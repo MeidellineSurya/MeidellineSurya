@@ -85,6 +85,6 @@ Full working rights in Australia 🇦🇺 · based in Melbourne
 
 [![Email](https://img.shields.io/badge/meidellinesurya@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:meidellinesurya@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/linkedin.com/in/meidellinesurya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/meidellinesurya)
-[![VIRA](https://img.shields.io/badge/vira--search.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://vira-search.vercel.app)
+[![VIRA](https://img.shields.io/badge/viraesearch.com-000000?style=flat&logo=vercel&logoColor=white)](https://www.viraesearch.com/)
 
 *open to junior software engineering, AI engineering, or security roles in Melbourne or remote · full working rights in Australia · no sponsorship needed*
