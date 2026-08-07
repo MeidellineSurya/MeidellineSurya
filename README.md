@@ -3,6 +3,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=FF2D8B&height=200&section=header&text=Meidelline%20Surya&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=cs%20student%20%C2%B7%20ai%20builder%20%C2%B7%20student%20founder&descAlignY=55&descAlign=50)
 
 **cs student · ai builder · student founder**
+
 University of Melbourne · Computing and Software Systems · graduating Dec 2026
 Full working rights in Australia 🇦🇺 · based in Melbourne
 
