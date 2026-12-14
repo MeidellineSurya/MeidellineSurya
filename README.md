@@ -1,15 +1,23 @@
-# hi, i'm mei 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="Meidelline Surya — full-stack &amp; ai engineer" width="100%">
+</picture>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=FF2D8B&height=200&section=header&text=Meidelline%20Surya&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=full-stack%20%26amp%3B%20ai%20engineer&descAlignY=55&descAlign=50)
+# hi, i'm mei 👋
 
 **full-stack & ai engineer — I build AI features end to end, and measure whether they actually help**
 
 University of Melbourne · Computing and Software Systems · completed Dec 2026
+
 Full working rights in Australia 🇦🇺 · based in Melbourne · portfolio: [personal-web-369c.vercel.app](https://personal-web-369c.vercel.app)
 
 ---
 
 ## what i've shipped
+
+<a href="https://www.viraesearch.com"><img src="assets/vira.jpg" alt="VIRA landing page at viraesearch.com" width="100%"></a>
+
+<a href="https://github.com/MeidellineSurya/DewBetter"><img src="assets/dewbetter.jpg" alt="DewBetter: ingredient flags, a proposed week, and the agent's step-by-step trace" width="49%"></a> <a href="https://mpowered-demo.expo.app"><img src="assets/mpowered.jpg" alt="MPowered Health demo: landing screen and onboarding" width="49%"></a>
 
 | project | what it does | stack | live |
 |---|---|---|---|
