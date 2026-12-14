@@ -1,6 +1,6 @@
 # hi, i'm mei 👋
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=FF2D8B&height=200&section=header&text=Meidelline%20Surya&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=full-stack%20%26%20ai%20engineer&descAlignY=55&descAlign=50)
+![header](https://capsule-render.vercel.app/api?type=waving&color=FF2D8B&height=200&section=header&text=Meidelline%20Surya&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=full-stack%20%26amp%3B%20ai%20engineer&descAlignY=55&descAlign=50)
 
 **full-stack & ai engineer — I build AI features end to end, and measure whether they actually help**
 
